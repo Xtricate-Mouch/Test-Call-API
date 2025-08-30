@@ -1,0 +1,32 @@
+{
+  "id": "2e0f6ee1-9df0-4324-b79a-d6fae4173797",
+  "name": "XKH-Mouch-API",
+  "publisher": "XKH-Mouch Publisher",
+  "version": "26.0.0.5",
+  "brief": "",
+  "description": "Test API",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 50350,
+      "to": 50400
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
